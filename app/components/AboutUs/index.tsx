@@ -43,16 +43,16 @@ export default function AboutUs() {
               />
             </div>
             <p className="text-slate-800 font-medium text-base inter w-3/4 text-center">
-            {t("pageDesc")}
+              {t("pageDesc")}
             </p>
           </div>
         </div>
         <div className="absolute top-0 z-0 hidden sm:w-2/3 sm:block md:w-1/2">
-        <Image
-                src={yellowPaws}
-                alt={"Yellow Paws"}
-                className="scale-x-[-1] scale-y-[-1]"
-              />
+          <Image
+            src={yellowPaws}
+            alt={"Yellow Paws"}
+            className="scale-x-[-1] scale-y-[-1]"
+          />
         </div>
         <div className="bg-white h-[100px] w-full absolute bottom-0 z-20"></div>
         <div className="max-w-7xl mx-auto flex justify-center items-center relative z-30 md:px-12 sm:px-7 px-5">
@@ -60,21 +60,23 @@ export default function AboutUs() {
         </div>
       </section>
       {/* section 2 */}
-      <section id="whoWeAre" className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20">
+      <section
+        id="whoWeAre"
+        className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20"
+      >
         <div
           className="w-full flex flex-col justify-between max-w-7xl mx-auto items-center gap-y-10
             md:flex-row md:gap-x-20"
         >
           <div className="gap-y-8 flex flex-col md:w-1/2">
-            <DynamicTitle namespace={"AboutUs"} translationKey={"whoWeAre"}/>
+            <DynamicTitle namespace={"AboutUs"} translationKey={"whoWeAre"} />
             <p
               className="inter text-base text-slate-800 font-regular"
               style={{ whiteSpace: "pre-line" }}
               dangerouslySetInnerHTML={{
                 __html: t("whoWeAreDesc").replace(/\n/g, "<br/><br/>"),
               }}
-            >
-            </p>
+            ></p>
           </div>
           <div className="md:w-1/2">
             <Image
@@ -87,7 +89,10 @@ export default function AboutUs() {
       {/* section 3 */}
       <Reasons></Reasons>
       {/* section 4 */}
-      <section id="whatWeDo" className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20">
+      <section
+        id="whatWeDo"
+        className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20"
+      >
         <div
           className="w-full flex flex-col justify-between max-w-7xl mx-auto items-center gap-y-10
             md:flex-row md:gap-x-20"
@@ -105,15 +110,14 @@ export default function AboutUs() {
             />
           </div>
           <div className="gap-y-8 flex flex-col md:w-1/2">
-          <DynamicTitle namespace={"AboutUs"} translationKey={"whatWeDo"}/>
+            <DynamicTitle namespace={"AboutUs"} translationKey={"whatWeDo"} />
             <p
               className="inter text-base text-slate-800 font-regular"
               style={{ whiteSpace: "pre-line" }}
               dangerouslySetInnerHTML={{
                 __html: t("whatWeDoDesc").replace(/\n/g, "<br/><br/>"),
               }}
-            >
-            </p>
+            ></p>
           </div>
         </div>
       </section>

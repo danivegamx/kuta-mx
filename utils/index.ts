@@ -1,25 +1,27 @@
-import React, { ReactNode } from 'react';
+import React, { ReactNode } from "react";
 
-import TwoColumns from '../app/components/TwoColumns';
-import ThreeColumns from '../app/components/ThreeColumns';
-import InfoBanner from '../app/components/InfoBanner';
+import TwoColumns from "../app/components/TwoColumns";
+import ThreeColumns from "../app/components/ThreeColumns";
+import InfoBanner from "../app/components/InfoBanner";
 
 export const navigation = [
-  { label: 'Nosotros', link: '/nosotros' },
-  { label: 'Historias', link: '/#stories' },
-  { label: 'Adopciones', link: '/adopciones' },
+  { label: "Nosotros", link: "/nosotros" },
+  { label: "Historias", link: "/#stories" },
+  { label: "Adopciones", link: "/adopciones" },
 ];
 
-export const getContentType = (type: string): (({ data }: any) => React.JSX.Element) => {
+export const getContentType = (
+  type: string,
+): (({ data }: any) => React.JSX.Element) => {
   let Component = TwoColumns;
   switch (type) {
-    case 'dos-columnas':
+    case "dos-columnas":
       Component = TwoColumns;
       break;
-    case 'tres-columnas':
+    case "tres-columnas":
       Component = ThreeColumns;
       break;
-    case 'info-banners':
+    case "info-banners":
       Component = InfoBanner;
       break;
     default:
@@ -29,39 +31,47 @@ export const getContentType = (type: string): (({ data }: any) => React.JSX.Elem
 };
 
 export const metadataInitialState = {
-  titulo: '',
+  titulo: "",
   gracias: {},
-  introduccion: '',
-  secciones: [{
-    title: '',
-    metadata: {
-      preguntas: [{
-        pregunta: [{
-          id: '-1',
-          metadata: {
-            etiqueta_de_pregunta: '',
-            requerido: false,
-            opciones: []
+  introduccion: "",
+  secciones: [
+    {
+      title: "",
+      metadata: {
+        preguntas: [
+          {
+            pregunta: [
+              {
+                id: "-1",
+                metadata: {
+                  etiqueta_de_pregunta: "",
+                  requerido: false,
+                  opciones: [],
+                },
+                type: "",
+                slug: "",
+              },
+            ],
           },
-          type: '',
-          slug: ''
-        }]
-      }],
-      texto_opcional: ''
-    }
-  }]
+        ],
+        texto_opcional: "",
+      },
+    },
+  ],
 };
 
 export const mascotdataInitialState = {
-  title: '',
+  title: "",
   foto_mascota_1: {
-    imgix_url: ''
+    imgix_url: "",
   },
-  edad: '',
-  raza: '',
-  fecha_de_resguardo: '',
-  genero: '',
+  edad: "",
+  raza: "",
+  fecha_de_resguardo: "",
+  genero: {
+    value: "",
+  },
   talla: {
-    value: ''
-  }
+    value: "",
+  },
 };

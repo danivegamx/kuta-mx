@@ -6,12 +6,12 @@ import Navigation from "../components/Navigation";
 function Nosotros() {
   return (
     <main>
-          <header>
-            <Navigation />
-          </header>
-          <AboutUs />
-          <Footer />
-        </main>
+      <header className="md:px-10 px-5">
+        <Navigation />
+      </header>
+      <AboutUs />
+      <Footer />
+    </main>
   );
 }
 export default Nosotros;

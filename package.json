@@ -10,12 +10,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@awesome.me/kit-00ef83a093": "^1.0.7",
-    "@awesome.me/kit-e994b6ac63": "^1.0.7",
     "@cosmicjs/sdk": "^1.0.11",
-    "@fortawesome/fontawesome-svg-core": "^6.5.2",
-    "@fortawesome/pro-solid-svg-icons": "^6.5.2",
-    "@fortawesome/react-fontawesome": "^0.2.2",
     "@headlessui/react": "^1.7.19",
     "@nextui-org/react": "^2.4.0",
     "@types/react-slick": "^0.23.13",

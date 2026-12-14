@@ -5,11 +5,24 @@
         "Adopciones": "Adopciones",
         "contactUs": "Contáctanos"
     },
-    "Home": {
+    "Hero": {
         "sloganP1": "Mi raza favorita es",
         "sloganP2": "Adoptada",
-        "heroText": "Explore mascotas en busca de un hogar lleno de amor, como el tuyo.",
+        "heroText": "Descubre a las mascotas que buscan un hogar lleno de amor como el tuyo. Nos comprometemos a llevar a cabo un proceso de adopción responsable para garantizar el bienestar de cada animal. A continuación, te contamos más sobre cómo trabajamos.",
         "adoptToday": "Adopta Hoy",
+        "howItWorks": "Cómo funciona",
+        "Cards": {
+            "step1Title": "Meet our pets",
+            "step1Description": "Mira a los rescatados que buscan un hogar definitivo. Todos fueron salvados de situaciones difíciles y viven en hogares temporales hasta encontrar a su familia.",
+            "seeAdoptions": "Ver Disponibles",
+            "learnMore": "Ver más",
+            "step2Title": "Solicita la adopción",
+            "step2Description": "Lee el perfil de tu mascota favorita y llena nuestro breve formulario para asegurarnos de que sean el uno para el otro.",
+            "step3Title": "¡Agenda un encuentro!",
+            "step3Description": "Una vez que nuestro equipo revise y apruebe tu solicitud, nos comunicaremos contigo para presentarte a tu posible nuevo compañero."
+        }
+    },
+    "Home": {
         "musicExperience": "Experiencia con música",
         "home4PawsTitle": {
             "color": "text-blue",
@@ -79,6 +92,27 @@
                 "En Kuta"
             ]
         },
+        "description": "En Kuta, seguimos un proceso cuidadoso para asegurarnos de que cada mascota encuentre un hogar seguro, amoroso y adecuado. Conoce los pasos que debes seguir para darle la bienvenida a tu nuevo mejor amigo:",
+        "stepOne": {
+            "title": "Conoce A Nuestras Mascotas",
+            "description": "Explora los perfiles de los perros y gatos que buscan hogar y descubre cual de ellos te roba el corazón.",
+            "button": "Ver Mascotas Disponibles"
+        },
+        "stepTwo": {
+            "title": "Llena El Cuestionario De Adopcion",
+            "description": "Responde las preguntas para conocer más de ti, de tú dinámica y hogar.",
+            "button": "Ver Mascotas Disponibles"
+        },
+        "stepThree": {
+            "title": "Agenda Una Cita",
+            "description": "Programa un encuentro para conocer personalidad, convivir y saber si ambas partes hacen clic.",
+            "button": "Ver Mascotas Disponibles"
+        },
+        "stepFour": {
+            "title": "Si Hay Química... ¡Seguimos!",
+            "description": "Si hay química entre ustedes, te lo haremso saber y te guiaremos para lo último de este proceso.",
+            "button": "Aprender Más"
+        },
         "firstStep": "Llena el cuestionario de adopción",
         "firstStepDesc": "Cuéntanos sobre ti y tu entorno para asegurarnos de que la mascota se adapte a tu estilo de vida.",
         "secondStep": "Primera cita con la mascota",
@@ -89,6 +123,33 @@
         "requirement2": "Contar con una camita cómoda para su descanso",
         "requirement3": "Tener una placa de identificación",
         "requirement4": "Y lo más importante: mucho amor y compromiso"
+    },
+    "NextSteps": {
+        "title": {
+            "color": "text-yellow",
+            "highlightPosition": 1,
+            "parts": [
+                "Lo Que",
+                "Sigue"
+            ]
+        },
+        "description": "Una vez que se decida dar la bienvenida al nuevo integrante, será importante considerar lo siguiente.",
+        "requirementOne": {
+            "title": "Gastos Básicos",
+            "description": "Recuperación de gastos básicos: vacunas, desparasitación y esterelización."
+        },
+        "requirementTwo": {
+            "title": "Una Camita Cómoda",
+            "description": "Un espacio propio y acogedor para que descanse en su nuevo hogar."
+        },
+        "requirementThree": {
+            "title": "Placa De Identificación",
+            "description": "Una placa con tus datos de contacto para mantenerlo seguro desde el primer día."
+        },
+        "requirementFour": {
+            "title": "Mucho Amor Y Compromiso",
+            "description": "La disposición y el cariño para cuidarlo y hacerlo parte de tu familia para siempre."
+        }
     },
     "Process": {
         "firstStep": "Rescate",
