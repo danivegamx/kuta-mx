@@ -76,7 +76,7 @@ export default function Pet({ isLanding = false }: PetProps) {
         className={`${
           isLanding
             ? "md:flex md:flex-row md:flex-wrap md:w-full"
-            : "w-full md:grid-cols-2 lg:grid-cols-4"
+            : "w-full md:grid-cols-3 lg:grid-cols-4"
         } 
       overflow-hidden gap-5 grid grid-cols-1 sm:grid-cols-2 w-full
       ${!isLanding ? "items-center" : "justify-center"}`}
