@@ -96,26 +96,22 @@
         "stepOne": {
             "title": "Meet the Pets",
             "description": "Browse through the cats and dogs currently looking for a home and see who steals your heart.",
-            "button": "See Available Adoptions",
-            "link": "/adopciones"
+            "button": "See Available Adoptions"
         },
         "stepTwo": {
             "title": "Submit Your Application",
             "description": "Answer the questions to learn more about yourself, your family dynamics, and your home.",
-            "button": "See Available Adoptions",
-            "link": "/adopciones"
+            "button": "See Available Adoptions"
         },
         "stepThree": {
             "title": "Set Up A Date",
             "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
-            "button": "See Available Adoptions",
-            "link": "/adopciones"
+            "button": "See Available Adoptions"
         },
         "stepFour": {
             "title": "If there's chemistry... Let's continue!",
             "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
-            "button": "Learn More",
-            "link": "/adopciones"
+            "button": "Learn More"
         },
         "firstStep": "Fill the adoption questionnare",
         "firstStepDesc": "Tell us about yourself and your environment to make sure the pet fits your lifestyle.",

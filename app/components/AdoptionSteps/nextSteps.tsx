@@ -12,7 +12,10 @@ interface NextStepsProps {
 export default function NextSteps({ simplified = false }: NextStepsProps) {
   const t = useTranslations("NextSteps");
   return (
-    <section className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-10">
+    <section
+      id="nextSteps"
+      className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-10"
+    >
       <div
         className={`p-5 md:p-10 rounded-xl items-center flex flex-col md:flex-col lg:flex-row gap-10 max-w-7xl mx-auto lg:max-h-[670px]
         ${simplified ? "bg-white border border-dashed border-yellow" : "bg-gradient-to-br from-lightYellow to-lightPink"}`}

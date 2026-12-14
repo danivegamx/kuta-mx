@@ -96,26 +96,22 @@
         "stepOne": {
             "title": "Conoce A Nuestras Mascotas",
             "description": "Explora los perfiles de los perros y gatos que buscan hogar y descubre cual de ellos te roba el corazón.",
-            "button": "Ver Mascotas Disponibles",
-            "link": "/adopciones"
+            "button": "Ver Mascotas Disponibles"
         },
         "stepTwo": {
             "title": "Llena El Cuestionario De Adopcion",
             "description": "Responde las preguntas para conocer más de ti, de tú dinámica y hogar.",
-            "button": "Ver Mascotas Disponibles",
-            "link": "/adopciones"
+            "button": "Ver Mascotas Disponibles"
         },
         "stepThree": {
             "title": "Agenda Una Cita",
             "description": "Programa un encuentro para conocer personalidad, convivir y saber si ambas partes hacen clic.",
-            "button": "Ver Mascotas Disponibles",
-            "link": "/adopciones"
+            "button": "Ver Mascotas Disponibles"
         },
         "stepFour": {
             "title": "Si Hay Química... ¡Seguimos!",
             "description": "Si hay química entre ustedes, te lo haremso saber y te guiaremos para lo último de este proceso.",
-            "button": "Aprender Más",
-            "link": "/adopciones"
+            "button": "Aprender Más"
         },
         "firstStep": "Llena el cuestionario de adopción",
         "firstStepDesc": "Cuéntanos sobre ti y tu entorno para asegurarnos de que la mascota se adapte a tu estilo de vida.",

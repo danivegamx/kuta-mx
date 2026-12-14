@@ -11,6 +11,7 @@ export default function Steps({ variant = "full" }: StepsProps) {
   const t = useTranslations("AdoptionSteps");
   return (
     <section
+      id="adoptionSteps"
       className={`px-5 py-10 sm:px-7 sm:py-7 relative flex flex-col gap-5 max-w-7xl mx-auto w-full ${variant === "condensed" ? "justify-start bg-gradient-to-r from-[#FEE2B8] to-[#FBDFDA] rounded-lg md:p-5" : "justify-center md:px-12 md:py-10"}`}
     >
       <div
