@@ -2,13 +2,10 @@
 
 import { useEffect, useState, useRef } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { byPrefixAndName } from "@awesome.me/kit-e994b6ac63/icons";
 import moment from "moment";
-import { content } from "../../../assets/Content/content";
 import Loading from "./loading";
 import Sending from "./sending";
-import benchDog from "../../../assets/benchDog.png"
+import benchDog from "../../../assets/benchDog.png";
 import Image from "next/image";
 // import Journey from './journey';
 import { getQuestionnaireData, getMascotData, postForm } from "../../api";
@@ -18,9 +15,11 @@ import AdoptionSteps from "@/app/components/AdoptionSteps/adoptionSteps";
 import Requirements from "@/app/components/Requirements/requirements";
 import { useTranslations } from "next-intl";
 import dayjs from "dayjs";
+import Steps from "@/app/components/AdoptionSteps/steps";
+import NextSteps from "@/app/components/AdoptionSteps/nextSteps";
 
 const Questionnaire = () => {
-  const t = useTranslations("AdoptionProcess")
+  const t = useTranslations("AdoptionProcess");
   const ref = useRef(null);
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -30,7 +29,7 @@ const Questionnaire = () => {
   const [mascotData, setMascotdata] = useState(mascotdataInitialState);
   const { item: mascot, saveItem: saveMascot } = useLocalStorage(
     "mascot-id",
-    mascotId
+    mascotId,
   );
   const { item: yesNo, saveItem: saveYesNo } = useLocalStorage("yes-no", "");
   // * Section handling
@@ -95,7 +94,7 @@ const Questionnaire = () => {
       saveMascot(mascotId);
       if (localStorage.getItem("adoption-answers")) {
         saveAnswers(
-          JSON.parse(localStorage.getItem("adoption-answers") || "{}")
+          JSON.parse(localStorage.getItem("adoption-answers") || "{}"),
         );
       }
       if (localStorage.getItem("yes-no")) {
@@ -105,8 +104,16 @@ const Questionnaire = () => {
   }, [mascotId]);
 
   const { titulo, introduccion, secciones, gracias } = metadata;
-  const { edad, raza, title, genero, fecha_de_resguardo, foto_mascota_1, talla } =
-    mascotData;
+  const {
+    edad,
+    raza,
+    title,
+    genero,
+    fecha_de_resguardo,
+    foto_mascota_1,
+    talla,
+  } = mascotData;
+  // console.log(mascotData);
 
   const createValidationLayer = (sections: any) => {
     let validations: any = [];
@@ -124,7 +131,7 @@ const Questionnaire = () => {
     event: any,
     section: number,
     question: string,
-    displayQuestion: string
+    displayQuestion: string,
   ) => {
     let currentSection: any =
       answers[`seccion${section}` as keyof typeof answers];
@@ -196,10 +203,10 @@ const Questionnaire = () => {
   };
 
   const sizeMap: Record<string, string> = {
-    Pequeña: 'SM',
-    Mini: 'XS',
-    Mediana: 'MD',
-    Grande: 'LG',
+    Pequeña: "SM",
+    Mini: "XS",
+    Mediana: "MD",
+    Grande: "LG",
   };
 
   moment.locale("es");
@@ -218,7 +225,7 @@ const Questionnaire = () => {
     slug: string,
     required: boolean,
     index: number,
-    displayQuestion: string
+    displayQuestion: string,
   ) => {
     return options.map((option: any) => {
       const isChecked =
@@ -248,7 +255,7 @@ const Questionnaire = () => {
     slug: string,
     options: any,
     required: boolean,
-    displayQuestion: string
+    displayQuestion: string,
   ) => {
     let input = null;
     let answer = answers[`seccion${index}`]?.[slug]?.response || "";
@@ -302,7 +309,7 @@ const Questionnaire = () => {
               slug,
               required,
               index,
-              displayQuestion
+              displayQuestion,
             )}
           </form>
         );
@@ -315,15 +322,17 @@ const Questionnaire = () => {
     return <Loading />;
   } else {
     return (
-      <div className={`questionnaire-wrapper mx-auto relative md:bg-[url('/assets/paw-pattern.png')] bg-repeat bg-top bg-white ${currentSection !== 0 ? "flex justify-center" : ""}`}>
+      <div
+        className={`questionnaire-wrapper mx-auto relative md:bg-[url('/assets/paw-pattern.png')] bg-repeat bg-top bg-white ${currentSection !== 0 ? "flex justify-center" : ""}`}
+      >
         {/* <Journey sections={secciones} currentSection={currentSection} /> */}
         <section
-          className={`pt-[120px]  px-5 sm:px-7 md:px-12 ${currentSection !== 0 ? "hidden" : "block"
-            }`}
+          className={`p-5 sm:px-7 md:px-12 ${
+            currentSection !== 0 ? "hidden" : "block"
+          }`}
         >
-          <article className="flex flex-col sm:flex-row gap-y-6 gap-x-6 max-w-7xl mx-auto">
-            <AdoptionSteps isAdoption></AdoptionSteps>
-
+          <article className="flex flex-col-reverse md:flex-row gap-y-6 gap-x-6 max-w-7xl mx-auto">
+            <Steps variant="condensed" />
             <div className="flex-1">
               <div className="mascot-data">
                 <div
@@ -331,7 +340,7 @@ const Questionnaire = () => {
                 >
                   <div className="relative">
                     <div
-                      className={`rounded-t-lg h-[300px] md:w-[300px] lg:w-full`}
+                      className={`rounded-t-lg md:w-[300px]  aspect-square`}
                       style={{
                         background: `url(${foto_mascota_1.imgix_url})`,
                         backgroundSize: "cover",
@@ -340,7 +349,9 @@ const Questionnaire = () => {
                     />
                     <div className="w-11 h-8 bg-white rounded-b-lg border border-slate-400 absolute top-0 right-3 border-t-0">
                       <div className="w-full h-full flex justify-center items-center">
-                        <p className="font-inter text-slate-600">{sizeMap[talla?.value as string] || talla?.value}</p>
+                        <p className="font-inter text-slate-600">
+                          {sizeMap[talla?.value as string] || talla?.value}
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -354,17 +365,19 @@ const Questionnaire = () => {
                         <div className="px-3 py-1 bg-slate-200 rounded-full flex justify-center text-slate-800 inter items-center capitalize">
                           {raza}
                         </div>
+                        <p>{}</p>
                         <div
-                          className={`w-10 h-10 rounded-full flex justify-center items-center ${genero === "Hembra"
-                            ? "bg-rose-300"
-                            : "bg-[#8EC5FF]"
-                            }`}
+                          className={`w-10 h-10 rounded-full flex justify-center items-center ${
+                            genero?.value === "Hembra"
+                              ? "bg-rose-300"
+                              : "bg-[#8EC5FF]"
+                          }`}
                         >
                           <span
                             className="material-symbols-outlined text-white"
                             style={{ fontSize: "24px" }}
                           >
-                            {genero === "Hembra" ? "female" : "male"}
+                            {genero?.value === "Hembra" ? "female" : "male"}
                           </span>
                         </div>
                       </div>
@@ -377,7 +390,10 @@ const Questionnaire = () => {
                         >
                           cake
                         </span>
-                        <p className="inter font-medium text-slate-600">{moment().diff(edad, 'years')} {moment().diff(edad, 'years') !== 1 ? 'años' : 'año'}</p>
+                        <p className="inter font-medium text-slate-600">
+                          {moment().diff(edad, "years")}{" "}
+                          {moment().diff(edad, "years") !== 1 ? "años" : "año"}
+                        </p>
                       </div>
                       <div className="flex items-center gap-x-2">
                         <span
@@ -388,7 +404,7 @@ const Questionnaire = () => {
                         </span>
                         <p className="inter font-medium text-slate-600">
                           <span className="date">{`${moment(
-                            new Date(fecha_de_resguardo)
+                            new Date(fecha_de_resguardo),
                           ).fromNow()}`}</span>
                         </p>
                       </div>
@@ -408,14 +424,12 @@ const Questionnaire = () => {
             </div>
           </article>
         </section>
-        <section className={`px-5 py-6 sm:px-7 md:px-12 ${currentSection !== 0 ? "hidden" : "block"
-          }`} >
-          <div className="max-w-7xl mx-auto">
-            <Requirements isAdoption></Requirements>
-          </div>
-        </section>
-        <section className={`px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 ${currentSection !== 0 ? "hidden" : "block"
-          }`}>
+        <NextSteps simplified />
+        <section
+          className={`px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 ${
+            currentSection !== 0 ? "hidden" : "block"
+          }`}
+        >
           <div className="flex flex-col md:flex-row gap-x-20 gap-y-20 max-w-7xl mx-auto">
             <div className="flex flex-col w-full sm:flex-col gap-y-8 md:w-1/2">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-kulim">
@@ -423,11 +437,18 @@ const Questionnaire = () => {
               </h3>
               <div className="text-slate-700 whitespace-pre-line">
                 <p
-                  dangerouslySetInnerHTML={{ __html: t('importantContent').replace(/\n/g, "<br/><br/>") }}></p>
+                  dangerouslySetInnerHTML={{
+                    __html: t("importantContent").replace(/\n/g, "<br/><br/>"),
+                  }}
+                ></p>
                 <br></br>
-                <a className="font-medium" href="https://www.quantumstudios.dev/privacy-policy">{t("privacyPolicy")}</a>
+                <a
+                  className="font-medium"
+                  href="https://www.quantumstudios.dev/privacy-policy"
+                >
+                  {t("privacyPolicy")}
+                </a>
               </div>
-
             </div>
             <div className="md:w-1/2 flex items-center justify-end">
               <Image src={benchDog} alt={"Dog on a bench"} />
@@ -445,8 +466,9 @@ const Questionnaire = () => {
             return (
               <section
                 key={index}
-                className={`my-8 px-5 pb-10 sm:px-7 sm:pb-7 md:px-12 md:pb-20 w-full questionnaire-section ${currentSection === index ? "current" : ""
-                  }`}
+                className={`my-8 px-5 pb-10 sm:px-7 sm:pb-7 md:px-12 md:pb-20 w-full questionnaire-section ${
+                  currentSection === index ? "current" : ""
+                }`}
               >
                 <h2>{title}</h2>
                 <p>{texto_opcional}</p>
@@ -476,8 +498,9 @@ const Questionnaire = () => {
             return (
               <section
                 key={index}
-                className={`my-8 px-5 pb-10 sm:px-7 sm:pb-7 md:px-12 md:pb-20 w-full questionnaire-section ${currentSection === index ? "current" : ""
-                  }`}
+                className={`my-8 px-5 pb-10 sm:px-7 sm:pb-7 md:px-12 md:pb-20 w-full questionnaire-section ${
+                  currentSection === index ? "current" : ""
+                }`}
               >
                 <h2>{title}</h2>
                 <p>{texto_opcional}</p>
@@ -504,8 +527,9 @@ const Questionnaire = () => {
             return (
               <section
                 key={index}
-                className={`my-8 px-5 pb-10 sm:px-7 sm:pb-7 md:px-12 md:pb-20 w-full questionnaire-section ${currentSection === index ? "current" : ""
-                  }`}
+                className={`my-8 px-5 pb-10 sm:px-7 sm:pb-7 md:px-12 md:pb-20 w-full questionnaire-section ${
+                  currentSection === index ? "current" : ""
+                }`}
               >
                 <h2>{title}</h2>
                 <div className="questions grid grid-cols-2 gap-4">
@@ -529,7 +553,7 @@ const Questionnaire = () => {
                           question.slug,
                           question.metadata.opciones,
                           question.metadata.requerido,
-                          question.metadata.etiqueta_de_pregunta
+                          question.metadata.etiqueta_de_pregunta,
                         )}
                       </div>
                     );
@@ -566,8 +590,9 @@ const Questionnaire = () => {
           }
         })}
         <section
-          className={`md:my-8 questionnaire-section ${currentSection === 9 ? "current" : ""
-            }`}
+          className={`md:my-8 questionnaire-section ${
+            currentSection === 9 ? "current" : ""
+          }`}
         >
           <p dangerouslySetInnerHTML={{ __html: gracias }} />
           <button onClick={() => router.push("/")} className="main-primary">

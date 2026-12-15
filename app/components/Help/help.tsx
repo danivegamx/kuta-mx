@@ -38,7 +38,7 @@ const help = [
 ];
 
 export default function Help() {
-  const t = useTranslations("HowToHelp")
+  const t = useTranslations("HowToHelp");
 
   const help = [
     {
@@ -75,10 +75,13 @@ export default function Help() {
 
   return (
     <>
-      <section id="howToHelp" className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 relative">
+      <section
+        id="howToHelp"
+        className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 relative"
+      >
         <div className="max-w-7xl mx-auto items-center flex flex-col gap-y-8 relative z-10">
           <div className="gap-y-3 flex flex-col items-center">
-            <DynamicTitle namespace={"HowToHelp"} translationKey={"title"}/>
+            <DynamicTitle namespace={"HowToHelp"} translationKey={"title"} />
             <p
               className="inter text-base text-slate-800 font-regular text-center md:w-[80%]"
               style={{ whiteSpace: "pre-line" }}
@@ -86,10 +89,10 @@ export default function Help() {
               {t("howToHelp")}
             </p>
           </div>
-          <div className="flex flex-col gap-y-5 gap-x-5 sm:flex-row sm:flex-wrap md:flex-nowrap justify-center">
+          <div className="flex flex-col gap-y-5 gap-x-5 sm:flex-row sm:flex-wrap lg:flex-nowrap justify-center">
             {help.map((item, index) => (
               <div
-                className={`p-5 flex flex-col rounded-lg items-center gap-y-5 sm:w-[225px] md:w-full ${index % 2 === 0 ? "md:mb-20" : "md:mt-20"}`}
+                className={`p-5 flex flex-col rounded-lg items-center gap-y-5 sm:w-[225px] md:w-full ${index % 2 === 0 ? "lg:mb-20" : "lg:mt-20"}`}
                 style={{ backgroundColor: item.color }}
                 key={index}
               >
@@ -113,9 +116,11 @@ export default function Help() {
             ))}
           </div>
         </div>
-        <Image src={graySquiggle}
-              alt={`Gray Squiggle`}
-              className="absolute left-0 right-0 top-[250px] z-0 hidden md:block"/>
+        <Image
+          src={graySquiggle}
+          alt={`Gray Squiggle`}
+          className="absolute left-0 right-0 top-[250px] z-0 hidden md:block"
+        />
       </section>
     </>
   );

@@ -5,11 +5,24 @@
         "Adopciones": "Adoptions",
         "contactUs": "Contact Us"
     },
-    "Home": {
+    "Hero": {
         "sloganP1": "My favorite breed is",
         "sloganP2": "Adopted",
-        "heroText": "Explore pets looking for a loving home, just like yours.",
+        "heroText": "Explore pets looking for a loving home just like yours. We are dedicated to a responsible adoption process to ensure every animal's well-being. Learn more below about how we work.",
         "adoptToday": "Adopt Today",
+        "howItWorks": "How it works",
+        "Cards": {
+            "step1Title": "Meet our pets",
+            "step1Description": "Browse our rescues looking for forever homes. All are saved from difficult situations and cared for in temporary foster homes until they find their match.",
+            "seeAdoptions": "See Available Adoptions",
+            "learnMore": "Learn More",
+            "step2Title": "Apply to Adopt",
+            "step2Description": "Read your favorite pet’s profile, then fill out our quick application to make sure you're a great fit for each other.",
+            "step3Title": "Schedule a Meet & Greet",
+            "step3Description": "Once our team reviews and approves your application, we'll reach out to introduce you to your potential new companion!"
+        }
+    },
+    "Home": {
         "musicExperience": "Experience with music",
         "home4PawsTitle": {
             "color": "text-blue",
@@ -79,6 +92,27 @@
                 "In Kuta"
             ]
         },
+        "description": "At Kuta, we follow a thoughtful process to ensure every pet finds a safe, loving, and suitable home. Here are the steps to welcome your new best friend:",
+        "stepOne": {
+            "title": "Meet the Pets",
+            "description": "Browse through the cats and dogs currently looking for a home and see who steals your heart.",
+            "button": "See Available Adoptions"
+        },
+        "stepTwo": {
+            "title": "Submit Your Application",
+            "description": "Answer the questions to learn more about yourself, your family dynamics, and your home.",
+            "button": "See Available Adoptions"
+        },
+        "stepThree": {
+            "title": "Set Up A Date",
+            "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
+            "button": "See Available Adoptions"
+        },
+        "stepFour": {
+            "title": "If there's chemistry... Let's continue!",
+            "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
+            "button": "Learn More"
+        },
         "firstStep": "Fill the adoption questionnare",
         "firstStepDesc": "Tell us about yourself and your environment to make sure the pet fits your lifestyle.",
         "secondStep": "First date with the pet",
@@ -89,6 +123,34 @@
         "requirement2": "Have a comfortable bed for your pets break",
         "requirement3": "Have an identification plate",
         "requirement4": "And most importantly: a lot of love and commitment"
+    },
+    "NextSteps": {
+        "title": {
+            "color": "text-yellow",
+            "highlightPosition": 1,
+            "parts": [
+                "What Comes",
+                "Next",
+                "?"
+            ]
+        },
+        "description": "Once you've decided to welcome the new member, it will be important to consider the following.",
+        "requirementOne": {
+            "title": "Basic Expenses",
+            "description": "Collection of basic expenses: vaccinations, deworming, and spaying/neutering."
+        },
+        "requirementTwo": {
+            "title": "A Cozy Bed",
+            "description": "A comfortable bed ready for them to rest and settle into their new home."
+        },
+        "requirementThree": {
+            "title": "An ID Tag",
+            "description": "A tag with your contact info to keep your pet safe from day one."
+        },
+        "requirementFour": {
+            "title": "Love & Commitment",
+            "description": "A lifelong promise of patience, care, and unconditional love."
+        }
     },
     "Process": {
         "firstStep": "Rescue",

@@ -6,9 +6,10 @@ import steps from "../../../assets/steps-triangle.png";
 import stepsLine from "../../../assets/steps-line.png";
 import Image from "next/image";
 import Pet from "../Pet/pet";
-import AdoptionSteps from "../AdoptionSteps/adoptionSteps";
 import { useTranslations } from "next-intl";
 import { DynamicTitle } from "../DynamicTitle/dynamicTitle";
+import Steps from "../AdoptionSteps/steps";
+import NextSteps from "../AdoptionSteps/nextSteps";
 
 export default function Adoptions() {
   const t = useTranslations("Adoptions");
@@ -82,12 +83,13 @@ export default function Adoptions() {
       {/* section 3 */}
       <section className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20">
         <div className="w-full flex flex-col items-start max-w-7xl mx-auto gap-y-8">
-          <DynamicTitle namespace={"Adoptions"} translationKey={"petsTitle"}/>
+          <DynamicTitle namespace={"Adoptions"} translationKey={"petsTitle"} />
           <Pet></Pet>
         </div>
       </section>
       {/* section 4 */}
-      <AdoptionSteps></AdoptionSteps>
+      <Steps />
+      <NextSteps />
       <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400"
         rel="stylesheet"
