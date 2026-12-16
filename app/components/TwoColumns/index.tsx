@@ -14,7 +14,7 @@ export default function TwoColumns({ data }: any) {
             <p className="text-lg md:text-3xl text-center md:text-start mt-4 md:mt-8 mx-4">{descripcion}</p>
             <div className="cta-group text-lg md:text-2xl text-center md:text-start mx-4">
               {
-                boton && (<Button data={boton} />)
+                boton && (<Button title={boton.title} link={boton.metadata?.url} variant={boton.metadata?.sin_borde ? "filled" : "outlined"} />)
               }
             </div>
           </article>
@@ -46,7 +46,7 @@ export default function TwoColumns({ data }: any) {
             <p className="text-lg md:text-3xl text-center md:text-start mt-4 md:mt-8 mx-4">{descripcion}</p>
             <div className="cta-group text-lg md:text-2xl text-center md:text-start mx-4">
               {
-                boton && (<Button data={boton} />)
+                boton && (<Button title={boton.title} link={boton.metadata?.url} variant={boton.metadata?.sin_borde ? "filled" : "outlined"} />)
               }
             </div>
           </article>
