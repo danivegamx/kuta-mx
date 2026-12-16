@@ -20,7 +20,7 @@ function MascotCard(data: any) {
           <h2>{ title }<span>{genero.value === "Hembra" ? <FaVenus className="female"/> : <FaMars className="male" />}</span></h2>
           <p>{ raza }<span>{` · ${edad} años`}</span></p>
         </div>
-        <div className="buttons"><Button data={{ title: 'Aplicar', type: 'botones-primarios', metadata: { url: `/cuestionario?mascotId=${slug}`, color: 'rgb(89,76,129)', sin_border: false } }} /></div>
+        <div className="buttons"><Button title="Aplicar" link={`/cuestionario?mascotId=${slug}`} variant="filled" /></div>
       </div>
     </div>
   );
