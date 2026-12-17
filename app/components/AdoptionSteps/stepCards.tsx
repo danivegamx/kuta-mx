@@ -96,7 +96,8 @@ export default function StepCards({ condensed = false }: StepCardsProps) {
                   </p>
                 </div>
                 <Button
-                  variant="blueLink"
+                  variant="blueOutline"
+                  fullWidth
                   title={step.linkText}
                   link={step.link}
                 />

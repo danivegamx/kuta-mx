@@ -46,33 +46,8 @@ export default function Hero() {
           />
         </div>
 
-        <div className="flex flex-col gap-5 z-10">
-          <div className="flex flex-row gap-5 justify-center">
-            <div className="flex gap-5 items-center">
-              <Image
-                src={leftArrow}
-                alt="down arrow"
-                width={21}
-                height={16}
-                className="shrink-0"
-                style={{ height: "30px", width: "auto" }}
-              />
-            </div>
-            <h4 className="font-caveat text-3xl text-white text-wrap leading-none">
-              {t("howItWorks")}
-            </h4>
-            <Image
-              src={rightArrow}
-              alt="down arrow"
-              width={21}
-              height={16}
-              className="shrink-0"
-              style={{ height: "30px", width: "auto" }}
-            />
-          </div>
-          <div className="md:min-h-[250px] rounded-2xl p-2.5 bg-white/15 backdrop-blur-xl border border-white/30 shadow-[inset_0_1px_1px_rgba(255,255,255,0.6),0_8px_24px_rgba(0,0,0,0.12)]">
-            <Cards />
-          </div>
+        <div className="md:min-h-[250px] z-10 rounded-2xl p-2.5 bg-white/15 backdrop-blur-xl border border-white/30 shadow-[inset_0_1px_1px_rgba(255,255,255,0.6),0_8px_24px_rgba(0,0,0,0.12)]">
+          <Cards />
         </div>
         <Image
           src={heroPets}
